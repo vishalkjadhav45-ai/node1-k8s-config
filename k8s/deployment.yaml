@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: node1
-          image: public.ecr.aws/q4l6r6d3/node1:latest
+          image: vishalkjadhav45/node1:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
