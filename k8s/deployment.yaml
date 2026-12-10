@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: node1
-          image: vishalkjadhav45/node1:a9a6550a1fb1fbd572d4455f7d0a323ebce1a944
+          image: vishalkjadhav45/node1:bc41aaab1b252d169c36fd175f8a9abfca09e085
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
